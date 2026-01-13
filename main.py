@@ -5,6 +5,9 @@ Coordinates the Extract, Transform, Load workflow with
 checkpoint support for resilient pipeline execution.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import logging
 import sys
 
